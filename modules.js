@@ -1077,7 +1077,8 @@ const MODULES_DB = {
     ],  // описание
 
     related: [
-      { title: "Swordflight: Chapter 2", type: "Продолжение →", url: "module.html?id=swordflight-2" }
+      { title: "Swordflight: Chapter 2", type: "Продолжение →", url: "module.html?id=swordflight-2" },
+      { title: "Snow Hunt", type: "Другая история →", url: "module.html?id=snow-hunt" }
     ],
 
     authors: [
@@ -1295,6 +1296,57 @@ const MODULES_DB = {
       "images/swordflight-5-1.jpg",
       "images/swordflight-5-2.jpg",
       "images/swordflight-5-3.jpg"
+    ]
+  },
+
+    "snow-hunt": {
+    title: "Snow Hunt", // Название
+    game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
+    cover: "images/snow-hunt-banner.jpg", // Превью
+    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
+    cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
+    cepLabel: "", // Текст на кнопке Скачать CEP
+    installUrl: "install.html", // Ссылка на кнопке "Как установить"
+    reviewUrl: "", // Ссылка на кнопке "Обзор"
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "22.10.2022",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "35 часов",
+      "Ролеплей": "Много",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "11-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "TheAngeDechu, Валерий Жмышенко, Яна Гудимова, Lord_Draconis"
+    },
+
+    score: "9.1", // рейтинг
+    awards: [
+    "🏆 NWVault Hall of Fame"
+    ], // награды
+
+    description: [
+      "Модуль был сделан для участия в конкурсе Создай приключение в феврале 2013 года.",
+      "Вы - охотник за головами, который оказался на крайнем севере в погоне за матерым преступником. Никакой цивилизации на мили вокруг, если не считать одинокой охотничьей сторожки. Ваша жертва скрывается где-то поблизости, среди этих заснеженных пустошей, полных опасных тварей, диких орочьих племен и не только. Но где именно?"      
+    ],  // описание
+
+    related: [
+        { title: "Swordflight: Chapter 1", type: "Другая история →", url: "module.html?id=swordflight-1" }
+    ],
+
+    authors: [
+      { name: "rogueknight333", role: "Разработчик модуля →", url: "catalog.html?author=rogueknight333" }
+    ],  // автор
+
+    screenshots: [
+      "images/snow-hunt-1.jpg",
+      "images/snow-hunt-2.jpg",
+      "images/snow-hunt-3.jpg"
     ]
   }
   
