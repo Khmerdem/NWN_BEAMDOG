@@ -1376,7 +1376,7 @@ const MODULES_DB = {
       "Перевод": "TheAngeDechu, Lord_Draconis"
     },
 
-    score: "0.0", // рейтинг
+    score: "7.3", // рейтинг
     awards: [
     ], // награды
 
