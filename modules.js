@@ -1840,6 +1840,168 @@ const MODULES_DB = {
       "images/myrannis-magic-shop-2.jpg",
       "images/myrannis-magic-shop-3.jpg"
     ]
+  },
+
+    "siege-of-shadowdale": {
+    title: "Siege of Shadowdale",
+    game: "nwn1",
+    cover: "images/siege-of-shadowdale-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "24.09.2002",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "4–6 часов",
+      "Ролеплей": "Мало",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "1–7 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Lord_Draconis, DZH"
+    },
+
+    score: "8.5",
+    awards: [
+      "🏆 NWVault Hall of Fame"
+    ],
+
+    description: [
+      "ВНИМАНИЕ!!! Если у вас EE версия игры, рекомендуем скачать ремастер данного модуля!",
+      "После короткого периода относительного мира, Долины снова сталкиваются с серьёзной угрозой. Отступление эльфов из великого леса Кормантор далеко на запад оставило брешь, открывающую путь для возвращения могущественного врага, изгнанного из региона в прошлом. Попав в Долину Теней, ваш герой — начинающий искатель приключений, вскоре будет вовлечён в нечестивый заговор злодея, стремящегося поставить весь регион на колени."
+    ],
+
+    related: [
+      { title: "Siege of Shadowdale EE", type: "Ремастер →", url: "module.html?id=siege-of-shadowdale-ee" },
+      { title: "Crimson Tides of Tethyr", type: "Другая история →", url: "module.html?id=crimson-tides-of-tethyr" },
+      { title: "Tyrants of the Moonsea", type: "Другая история →", url: "module.html?id=tyrants-of-the-moonsea" }
+    ],
+
+    authors: [
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
+    ],
+
+    screenshots: [
+      "images/siege-of-shadowdale-1.jpg",
+      "images/siege-of-shadowdale-2.jpg",
+      "images/siege-of-shadowdale-3.jpg"
+    ]
+  },
+
+    "crimson-tides-of-tethyr": {
+    title: "Crimson Tides of Tethyr",
+    game: "nwn1",
+    cover: "images/crimson-tides-of-tethyr-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "30.06.2005",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "15–25 часов",
+      "Ролеплей": "Средне",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "6–14 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "eradonna, DZH, Lord_Draconis"
+    },
+
+    score: "9.1",
+    awards: [
+      "🏆 NWVault Hall of Fame"
+    ],
+
+    description: [
+      "ВНИМАНИЕ!!! Если у вас EE версия игры, рекомендуем скачать ремастер данного модуля!",
+      "После многих лет кровопролитных войн, Тетир наконец-то обрёл долговременный период относительного спокойствия. Но даже в эти мирные дни край продолжает испытывать суровые испытания. По селениям бродят жестокие чудовища, оставляя за собой разрушения и человеческие жертвы. На восточных рубежах Тетира свирепствуют рыцари Чёрной Руки — зловещий орден, верный жрецу Телдорну Тёмночаянному и его злому божеству Бэйну. Однако самая страшная угроза зародилась лишь недавно — огромная орда монстров, известная как Ситилизианская империя.",
+      "Именно в это непростое время вы прибыли в столицу края, Дарромар, в поисках приключений и славы. Спрос на отважных наёмников здесь чрезвычайно высок, и неважно, какие цели вас привели сюда — ваши умения будут крайне востребованы."
+    ],
+
+    related: [
+      { title: "Crimson Tides of Tethyr EE", type: "Ремастер →", url: "module.html?id=crimson-tides-of-tethyr-ee" },
+      { title: "Siege of Shadowdale", type: "Другая история →", url: "module.html?id=siege-of-shadowdale" },
+      { title: "Tyrants of the Moonsea", type: "Другая история →", url: "module.html?id=tyrants-of-the-moonsea" }
+    ],
+
+    authors: [
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
+    ],
+
+    screenshots: [
+      "images/crimson-tides-of-tethyr-1.jpg",
+      "images/crimson-tides-of-tethyr-2.jpg",
+      "images/crimson-tides-of-tethyr-3.jpg"
+    ]
+  },
+
+    "tyrants-of-the-moonsea": {
+    title: "Tyrants of the Moonsea",
+    game: "nwn1",
+    cover: "images/tyrants-of-the-moonsea-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "07.01.2006",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "6–10 часов",
+      "Ролеплей": "Средне",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "12–15 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Юрий Руф, eradonna, Арсений Покровский, Lord_Draconis"
+    },
+
+    score: "8.4",
+    awards: [
+      "🏆 NWVault Hall of Fame",
+      "🎖️ Reviewers Award"
+    ],
+
+    description: [
+      "ВНИМАНИЕ!!! Если у вас EE версия игры, рекомендуем скачать ремастер данного модуля!",
+      "Безжалостная зима сковала своими ледяными тисками непреклонные города-государства Лунного моря. Эти приграничные земли, где верность и доброта подобны редким драгоценным камням, хранят в себе великие возможности и невероятные приключения для тех, кто сумеет выжить достаточно долго, чтобы обрести эти сокровища. Во время странствий по Долинам вам стало известно о серьёзной беде, что обрушилась на этот неспокойный край. Хотя распри и конфликты в Лунном море были всегда, происходящее ныне выбивается из привычной канвы событий: говорят, что в здешних землях появились демоны, а недавно возникший таинственный культ сеет лишь хаос и разрушение. Наконец-то прибыв в Вулнар вместе с дворфом-торговцем Мадоком, вы жаждете лишь тёплого очага и укрытия от леденящего холода. Но приключения уже ждут, и всё, что вас наставляет, — это боевой клич: «Дерзай и берегись!»"
+    ],
+
+    related: [
+      { title: "Tyrants of the Moonsea EE", type: "Ремастер →", url: "module.html?id=tyrants-of-the-moonsea-ee" },
+      { title: "Siege of Shadowdale", type: "Другая история →", url: "module.html?id=siege-of-shadowdale" },
+      { title: "Crimson Tides of Tethyr", type: "Другая история →", url: "module.html?id=crimson-tides-of-tethyr" }
+    ],
+
+    authors: [
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
+    ],
+
+    screenshots: [
+      "images/tyrants-of-the-moonsea-1.jpg",
+      "images/tyrants-of-the-moonsea-2.jpg",
+      "images/tyrants-of-the-moonsea-3.jpg"
+    ]
   }
+
   
 };
