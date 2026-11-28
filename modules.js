@@ -768,7 +768,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Gennady Rem", role: "Разработчик модуля →", url: "catalog.html?author=Gennady-Rem" },
+      { name: "Gennady Rem", role: "Разработчик модуля →", url: "catalog.html?author=Gennady+Rem" },
       { name: "Artlira", role: "Левел-дизайн, диалоги, квесты  →", url: "catalog.html?author=Artlira" },
       { name: "Вяч", role: "Диалоги, квесты, лит. редакция →", url: "catalog.html?author=Wyach" }
     ],  // автор
@@ -822,7 +822,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Gennady Rem", role: "Разработчик модуля →", url: "catalog.html?author=Gennady-Rem" }
+      { name: "Gennady Rem", role: "Разработчик модуля →", url: "catalog.html?author=Gennady+Rem" }
     ],  // автор
 
     screenshots: [
@@ -872,7 +872,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Дэниел Мут", role: "Разработчик модуля →", url: "catalog.html?author=Daniel-Muth" }
+      { name: "Дэниел Мут", role: "Разработчик модуля →", url: "catalog.html?author=Daniel+Muth" }
     ],  // автор
 
     screenshots: [
@@ -924,7 +924,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Дэйв Мейсон", role: "Разработчик модуля →", url: "catalog.html?author=Dave-Mason" },
+      { name: "Дэйв Мейсон", role: "Разработчик модуля →", url: "catalog.html?author=Dave+Mason" },
       { name: "СайдСтеп", role: "Сценарий →", url: "catalog.html?author=SideStep" }
     ],  // автор
 
@@ -1440,7 +1440,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Zoltan Gonda", role: "Разработчик модуля →", url: "catalog.html?author=zoltan-gonda" }
+      { name: "Zoltan Gonda", role: "Разработчик модуля →", url: "catalog.html?author=zoltan+gonda" }
     ],  // автор
 
     screenshots: [
@@ -1490,7 +1490,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Скотт Куркул", role: "Разработчик модуля →", url: "catalog.html?author=Scott-Kurlul" }
+      { name: "Скотт Куркул", role: "Разработчик модуля →", url: "catalog.html?author=Scott+Kurlul" }
     ],  // автор
 
     screenshots: [
@@ -1548,6 +1548,298 @@ const MODULES_DB = {
       "images/shadohaunt-2.jpg",
       "images/shadohaunt-3.jpg"
     ]
-  } 
+  },
+
+  "blackguard": {
+    title: "Blackguard", // Название
+    game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
+    cover: "images/blackguard-banner.jpg", // Превью
+    downloadUrl: "", // Ссылка на скачивание
+    downloadInfo: "", // Текст на кнопке ссылки
+    cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
+    cepLabel: "", // Текст на кнопке Скачать CEP
+    installUrl: "install.html", // Ссылка на кнопке "Как установить"
+    reviewUrl: "", // Ссылка на кнопке "Обзор"
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "19.01.2004",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "10 часов",
+      "Ролеплей": "Средне",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "1–8 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой, позже Тёмный страж",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Lebans_Tricky, Lord_Draconis"
+    },
+
+    score: "7.8", // рейтинг
+    awards: [
+      "🏆 NWVault Hall of Fame"
+    ], // награды
+
+    description: [
+      "Вы стоите около Яртара, вашей родины. Вы наконец-то дома после этих долгих лет с одной простой мыслью в голове — сжечь этот город дотла. Они все должны заплатить и особенно... она. Таинственный человек всё ещё приходит к вам во сне. Вы не знаете почему... Единственное, в чём вы уверены, так это в том, что ваши мечты сбудутся, и прежде чем это закончится, вы насадите её голову на пику. По пути вам придётся узнать...",
+      "Начало новой серии приключений, где вы становитесь растущим злом в мирном городе. Первая глава — Мечты о разрушении — создана для безумного и жаждущего мести персонажа, где он пойдёт по тёмному пути, чтобы стать негодяем."
+    ],  // описание
+
+    related: [],
+
+    authors: [
+      { name: "Steve B", role: "Разработчик модуля →", url: "catalog.html?author=Steve+B" }
+    ],  // автор
+
+    screenshots: [
+      "images/blackguard-1.jpg",
+      "images/blackguard-2.jpg",
+      "images/blackguard-3.jpg"
+    ]
+  },
+
+    "the-fate-of-daggerdale": {
+    title: "The Fate of Daggerdale",
+    game: "nwn1",
+    cover: "images/the-fate-of-daggerdale-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "16.11.2003",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "20 часов",
+      "Ролеплей": "Средне",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "5–10 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Lebans_Tricky, Lord_Draconis"
+    },
+
+    score: "8.0",
+    awards: [
+      "🏆 NWVault Hall of Fame"
+    ],
+
+    description: [
+      "Мир Долины Кинжала нарушен из-за нападений гуманоидов и зентаримской угрозы.",
+      "Орки, гоблиноиды и огры перешли от мелких набегов к осаде деревень.",
+      "Лорд Рэндалл Морн объявил войну врагам, оставив Даггер-Фоллз слабо защищённым.",
+      "Внутри закрытого города продолжают таинственно исчезать местные жители."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "ddraigcymraeg", role: "Разработчик модуля →", url: "catalog.html?author=ddraigcymraeg" }
+    ],
+
+    screenshots: [
+      "images/the-fate-of-daggerdale-1.jpg",
+      "images/the-fate-of-daggerdale-2.jpg",
+      "images/the-fate-of-daggerdale-3.jpg"
+    ]
+  },
+
+    "siege-of-the-heavens": {
+    title: "Siege of the Heavens",
+    game: "nwn1",
+    cover: "images/siege-of-the-heavens-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "19.10.2014",
+      "Сеттинг": "Авторский",
+      "Время игры": "-",
+      "Ролеплей": "Нет",
+      "Сражения": "Много",
+      "Количество игроков": "1",
+      "Нач. уровень": "40-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Lord_Draconis"
+    },
+
+    score: "9.0",
+    awards: [
+      "🎖️ Reviewers Award"
+    ],
+
+    description: [
+      "Объединённая армия дьяволов и демонов напала на небеса, оттеснив небесное воинство обратно в крепость. Силы добра удерживают позиции лишь благодаря мощи Архангелов, и небожители призывают легендарных смертных героев переломить исход битвы.",
+      "Высокоуровневый хардкорный модуль со сложными битвами против боссов, обладающих смертоносными уникальными способностями, требующими тактического подхода и быстрой реакции."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "Balkoth", role: "Разработчик модуля →", url: "catalog.html?author=Balkoth" }
+    ],
+
+    screenshots: [
+      "images/siege-of-the-heavens-1.jpg",
+      "images/siege-of-the-heavens-2.jpg",
+      "images/siege-of-the-heavens-3.jpg"
+    ]
+  },
+
+    "nwn-battleground": {
+    title: "NWN Battleground",
+    game: "nwn1",
+    cover: "images/nwn-battleground-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "Не указана",
+      "Сеттинг": "Авторский",
+      "Время игры": "Не указано",
+      "Ролеплей": "Нет",
+      "Сражения": "Много",
+      "Количество игроков": "Несколько",
+      "Нач. уровень": "1-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Lord_Draconis"
+    },
+
+    score: "",
+    awards: [],
+
+    description: [
+      "Сражение разворачивается на одной большой территории, где вы выбираете сторону Добра или Зла. Добывайте золото и ресурсы с помощью крестьян, чтобы нанимать войска, прокачивать охрану и улучшать постройки своего форта.",
+      "Многопользовательский режим в духе MOBA и стратегий с волнами врагов, нейтральными отрядами и торговцем, чей ассортимент обновляется со временем и включает редкую экипировку с цветовой градацией в стиле Diablo 2. Главная цель — уничтожить бассейн маны в центре вражеского форта."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "Эд Маршал", role: "Разработчик модуля →", url: "catalog.html?author=Эд+Маршал" }
+    ],
+
+    screenshots: [
+      "images/nwn-battleground-1.jpg",
+      "images/nwn-battleground-2.jpg",
+      "images/nwn-battleground-3.jpg"
+    ]
+  },
+
+    "shadowlords-chapter-1": {
+    title: "Shadowlords - Chapter I",
+    game: "nwn1",
+    cover: "images/shadowlords-chapter-1-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "Не указана",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "2–3 часа",
+      "Ролеплей": "Средне",
+      "Сражения": "Средне",
+      "Количество игроков": "1",
+      "Нач. уровень": "1-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Арсений Покровский, Lord_Draconis"
+    },
+
+    score: "8.9",
+    awards: [
+      "🏆 NWVault Hall of Fame"
+    ],
+
+    description: [
+      "История начинается в небольшом торговом городке Скорнубель. Верховная жрица Латандера Джосура получает тревожные видения о грядущих событиях и поручает героям доставить важное письмо капитану Прету, воеводе Красных Щитов, сдерживающему нашествие Зентарима с севера.",
+      "Первая глава классической сюжетной эпопеи «Повелители Тени» (Послание), которая заложила основу для многих последующих фанатских кампаний и вошла в Зал Славы NWVault."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "Адам Миллер", role: "Разработчик модуля →", url: "catalog.html?author=Адам+Миллер" }
+    ],
+
+    screenshots: [
+      "images/shadowlords-chapter-1-1.jpg",
+      "images/shadowlords-chapter-1-2.jpg",
+      "images/shadowlords-chapter-1-3.jpg"
+    ]
+  },
+
+    "myrannis-magic-shop": {
+    title: "Myrannis Magic Shop",
+    game: "nwn1",
+    cover: "images/myrannis-magic-shop-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "v1.69 / NWN:EE",
+      "Дата выхода": "Не указана",
+      "Сеттинг": "Авторский",
+      "Время игры": "15–20 минут",
+      "Ролеплей": "Мало",
+      "Сражения": "Нет",
+      "Количество игроков": "1",
+      "Нач. уровень": "1-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Волшебник или Чародей",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Арсений Сытин, Андрей Кабарухин"
+    },
+
+    score: "",
+    awards: [],
+
+    description: [
+      "Маг Миранни настоятельно попросил вас присмотреть за его лавкой, пока он находится в отъезде. Вместе с его фамильяром Благго вам предстоит следить за магическими артефактами и заключать сделки с покупателями.",
+      "Короткое юмористическое приключение без сражений, где на первый взгляд тихий и спокойный рабочий день превращается в череду неожиданных проблем с самого первого клиента."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "Mat Jobe", role: "Разработчик модуля →", url: "catalog.html?author=Mat+Jobe" }
+    ],
+
+    screenshots: [
+      "images/myrannis-magic-shop-1.jpg",
+      "images/myrannis-magic-shop-2.jpg",
+      "images/myrannis-magic-shop-3.jpg"
+    ]
+  }
   
 };
