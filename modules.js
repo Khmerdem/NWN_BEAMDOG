@@ -2952,7 +2952,97 @@ const MODULES_DB = {
       "images/infinite-dungeons-2.jpg",
       "images/infinite-dungeons-3.jpg"
     ]
-  }
+  },
 
-  
+  "baldurs-gate-reloaded": {
+    title: "Baldur's Gate Reloaded",
+    game: "nwn2",
+    cover: "images/baldurs-gate-reloaded-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "Требуется Kaedrin's PrC Pack",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "NWN 2",
+      "Дата выхода": "Не указано",
+      "Сеттинг": "Forgotten Realms",
+      "Время игры": "Не указано",
+      "Ролеплей": "Не указано",
+      "Сражения": "Не указано",
+      "Количество игроков": "Не указано",
+      "Нач. уровень": "1-й уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "DZH, Тайная личность, AliaVuorinen (Александра Амелина), Lord_Draconis, Lavalet, prozh"
+    },
+
+    score: "",
+    awards: [],
+
+    description: [
+      "Данный мод переносит сюжет Baldur's Gate и его аддона Tales of the Sword Coast на движок игры Neverwinter Nights 2. Мод разрабатывался долгих семь лет. Но ещё долгие годы не имел русской версии. Теперь такая возможность появилась и все могут вновь окунуться в напряжённый сюжет Baldur's Gate, но уже в 3D варианте."
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "Не указано", role: "Разработчик модуля →", url: "catalog.html?author=Не+указано" }
+    ],
+
+    screenshots: [
+      "images/baldurs-gate-reloaded-1.jpg",
+      "images/baldurs-gate-reloaded-2.jpg",
+      "images/baldurs-gate-reloaded-3.jpg"
+    ]
+  },
+
+   "misery-stone": {
+    title: "Misery Stone",
+    game: "nwn2",
+    cover: "images/misery-stone-banner.jpg",
+    downloadUrl: "",
+    downloadInfo: "",
+    cepUrl: "",
+    cepLabel: "",
+    installUrl: "install.html",
+    reviewUrl: "",
+
+    info: {
+      "Совместимость": "NWN 2",
+      "Дата выхода": "Не указано",
+      "Сеттинг": "Ravenloft",
+      "Время игры": "~10 часов",
+      "Ролеплей": "Не указано",
+      "Сражения": "Не указано",
+      "Количество игроков": "1",
+      "Нач. уровень": "9–14 уровень",
+      "Требования пола": "Нет",
+      "Требования классов": "Любой",
+      "Необходимость в ДМ": "Нет",
+      "Перевод": "Marmura, Базилисса"
+    },
+
+    score: "",
+    awards: [],
+
+    description: [
+      "Посетите Рэвенлофт, царство тьмы и тумана, в этом приключенческом модуле от BouncyRock Entertainment. Исследуйте каждый уголок Острова Страха, сразитесь с внушающими ужас тварями и одержите верх в этой извращенной игре на выживание!"
+    ],
+
+    related: [],
+
+    authors: [
+      { name: "BouncyRock Entertainment", role: "Разработчик модуля →", url: "catalog.html?author=BouncyRock+Entertainment" }
+    ],
+
+    screenshots: [
+      "images/misery-stone-1.jpg",
+      "images/misery-stone-2.jpg",
+      "images/misery-stone-3.jpg"
+    ]
+  } 
 };
