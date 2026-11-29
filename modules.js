@@ -770,7 +770,7 @@ const MODULES_DB = {
     authors: [
       { name: "Gennady Rem", role: "Разработчик модуля →", url: "catalog.html?author=Gennady+Rem" },
       { name: "Artlira", role: "Левел-дизайн, диалоги, квесты  →", url: "catalog.html?author=Artlira" },
-      { name: "Вяч", role: "Диалоги, квесты, лит. редакция →", url: "catalog.html?author=Wyach" }
+      { name: "Вяч", role: "Диалоги, квесты, лит. редакция →", url: "catalog.html?author=Вяч" }
     ],  // автор
 
     screenshots: [
@@ -806,7 +806,7 @@ const MODULES_DB = {
       "Перевод": "Российский модуль"
     },
 
-    score: "-", // рейтинг
+    score: "", // рейтинг
     awards: [
     ], // награды
 
@@ -872,7 +872,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Дэниел Мут", role: "Разработчик модуля →", url: "catalog.html?author=Daniel+Muth" }
+      { name: "Дэниел Мут", role: "Разработчик модуля →", url: "catalog.html?author=Дэниел+Мут" }
     ],  // автор
 
     screenshots: [
@@ -924,8 +924,8 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Дэйв Мейсон", role: "Разработчик модуля →", url: "catalog.html?author=Dave+Mason" },
-      { name: "СайдСтеп", role: "Сценарий →", url: "catalog.html?author=SideStep" }
+      { name: "Дэйв Мейсон", role: "Разработчик модуля →", url: "catalog.html?author=Дэйв+Мейсон" },
+      { name: "SideStep", role: "Сценарий →", url: "catalog.html?author=SideStep" }
     ],  // автор
 
     screenshots: [
@@ -1490,7 +1490,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Скотт Куркул", role: "Разработчик модуля →", url: "catalog.html?author=Scott+Kurlul" }
+      { name: "Скотт Куркул", role: "Разработчик модуля →", url: "catalog.html?author=Скотт+Куркул" }
     ],  // автор
 
     screenshots: [
@@ -2291,7 +2291,7 @@ const MODULES_DB = {
 
     authors: [
       { name: "Ossian Studios Inc.", role: "Разработчик модуля →", url: "catalog.html?author=Ossian+Studios+Inc." },
-      { name: "Люк Скаал", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скаал" }
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
     ],
 
     screenshots: [
@@ -2341,7 +2341,7 @@ const MODULES_DB = {
     related: [],
 
     authors: [
-      { name: "Люк Скаал", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скаал" }
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
     ],
 
     screenshots: [
@@ -2393,7 +2393,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Ossian Studios Inc.", role: "Разработчик модуля →", url: "catalog.html?author=Ossian+Studios+Inc." }
+      { name: "Ossian Studios", role: "Разработчик модуля →", url: "catalog.html?author=Ossian+Studios" }
     ],
 
     screenshots: [
@@ -2446,7 +2446,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Люк Скаал", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скаал" }
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
     ],
 
     screenshots: [
@@ -2494,11 +2494,11 @@ const MODULES_DB = {
     related: [
       { title: "Crimson Tides of Tethyr", type: "Оригинал →", url: "module.html?id=crimson-tides-of-tethyr" },
       { title: "Siege of Shadowdale EE", type: "Другая история →", url: "module.html?id=siege-of-shadowdale-ee" },
-      { title: "Tyrants of the Moonsea", type: "Другая история →", url: "module.html?id=tyrants-of-the-moonsea-ee" }
+      { title: "Tyrants of the Moonsea EE", type: "Другая история →", url: "module.html?id=tyrants-of-the-moonsea-ee" }
     ],
 
     authors: [
-      { name: "Люк Скаал", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скаал" }
+      { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
     ],
 
     screenshots: [
