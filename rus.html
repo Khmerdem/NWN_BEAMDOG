@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Русификатор — Neverwinter Nights</title>
+  <style>
+    :root {
+      --bg-main: #111215;
+      --bg-card: #181a1f;
+      --bg-header: #22252c;
+      --border-color: #2b2f38;
+      --accent-gold: #c8a96e;
+      --accent-gold-hover: #dfc084;
+      --text-main: #e2e4e9;
+      --text-muted: #9398a3;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    .breadcrumbs {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      display: flex;
+      gap: 6px;
+    }
+    .breadcrumbs a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+    .breadcrumbs a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 8px rgba(200, 169, 110, 0.7);
+    }
+
+    .header {
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .header h1 {
+      font-size: 28px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .header p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .btn-download {
+      flex: 1 1 280px;
+      display: block;
+      background-color: var(--accent-gold);
+      color: #111215;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 16px;
+      border-radius: 4px;
+      transition: background-color 0.2s;
+    }
+    .btn-download:hover {
+      background-color: var(--accent-gold-hover);
+    }
+    .btn-download span {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .btn-secondary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 4px;
+      transition: border-color 0.2s, transform 0.2s, background-color 0.2s;
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent-gold);
+      background-color: #1f2229;
+      transform: translateY(-2px);
+    }
+
+    .content-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .section-header {
+      background-color: var(--bg-header);
+      border-left: 3px solid var(--accent-gold);
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .content-card p {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .content-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .features-list {
+      list-style: none;
+      font-size: 14px;
+    }
+    .features-list li {
+      padding: 6px 0 6px 18px;
+      position: relative;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .features-list li:last-child {
+      border-bottom: none;
+    }
+    .features-list li::before {
+      content: "•";
+      color: var(--accent-gold);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    @media (max-width: 640px) {
+      .btn-secondary { flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="index.html">Главная</a> /
+    <span>Русификатор</span>
+  </nav>
+
+  <header class="header">
+    <h1>Русификатор Neverwinter Nights</h1>
+    <p>Актуальная версия перевода текста, диалогов, описаний предметов и интерфейса</p>
+  </header>
+
+  <div class="action-bar">
+    <a id="rus-download" href="https://yandex.ru..." target="_blank" class="btn-download">
+      СКАЧАТЬ РУСИФИКАТОР
+      <span>Для Neverwinter Nights: Enhanced Edition и v1.69</span>
+    </a>
+    <a href="install-rus.html" class="btn-secondary">
+      Как установить русификатор?
+    </a>
+  </div>
+
+  <section class="content-card">
+    <div class="section-header">Описание перевода</div>
+    <p>Данный русификатор включает в себя переработанный и исправленный перевод оригинальной кампании Neverwinter Nights, а также официальных дополнений Shadows of Undrentide (Тени Андертайда) и Hordes of the Underdark (Орды Андердарка).</p>
+    <p>В переводе исправлены критические ошибки старых пиратских локализаций, приведены к единому стандарту термины вселенной Forgotten Realms, названия заклинаний, навыков, классов и предметов.</p>
+  </section>
+
+  <section class="content-card">
+    <div class="section-header">Что входит в состав</div>
+    <ul class="features-list">
+      <li>Полный перевод интерфейса, меню, подсказок и журнала заданий.</li>
+      <li>Корректные кириллические шрифты для всех разрешений экрана (включая FullHD и 4K в Enhanced Edition).</li>
+      <li>Перевод всех диалогов, книг, записок и описаний экипировки.</li>
+      <li>Совместимость с пользовательскими модулями и дополнением CEP.</li>
+    </ul>
+  </section>
+</div>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://yandex.ru', 'ym');
+
+    ym(114728647, 'init', { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+
+    document.getElementById("rus-download").addEventListener("click", function() {
+        ym(114728647, 'reachGoal', 'download_module', {
+            module_id: 'rusifikator',
+            module_title: 'Русификатор NWN'
+        });
+    });
+</script>
+<noscript><div><img src="https://yandex.ru" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
