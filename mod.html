@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Модификация — Neverwinter Nights</title>
+  <style>
+    :root {
+      --bg-main: #111215;
+      --bg-card: #181a1f;
+      --bg-header: #22252c;
+      --border-color: #2b2f38;
+      --accent-gold: #c8a96e;
+      --accent-gold-hover: #dfc084;
+      --text-main: #e2e4e9;
+      --text-muted: #9398a3;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.5;
+      padding: 16px;
+    }
+
+    .container { max-width: 960px; margin: 0 auto; }
+
+    .breadcrumbs {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .breadcrumbs a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+    .breadcrumbs a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 8px rgba(200, 169, 110, 0.7);
+    }
+
+    .title-block {
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 12px;
+    }
+    .title-block h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .hero-banner {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid var(--border-color);
+      display: block;
+      margin-bottom: 20px;
+    }
+
+    .section-header {
+      background-color: var(--bg-header);
+      border-left: 3px solid var(--accent-gold);
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .info-block {
+      margin-bottom: 20px;
+    }
+    .info-list {
+      list-style: none;
+      font-size: 14px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 6px 16px;
+    }
+    .info-list li {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .info-list li:last-child {
+      border-bottom: none;
+    }
+    .info-list li span.label {
+      color: var(--text-muted);
+    }
+    .info-list li span.value {
+      color: var(--text-main);
+      font-weight: 500;
+      text-align: right;
+    }
+
+    .action-bar {
+      margin-bottom: 24px;
+    }
+    .btn-download {
+      display: block;
+      width: 100%;
+      background-color: var(--accent-gold);
+      color: #111215;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 16px;
+      border-radius: 4px;
+      transition: background-color 0.2s;
+    }
+    .btn-download:hover {
+      background-color: var(--accent-gold-hover);
+    }
+    .btn-download span {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      opacity: 0.85;
+      margin-top: 2px;
+    }
+
+    .description-block {
+      margin-bottom: 24px;
+    }
+    .description-text {
+      font-size: 15px;
+      color: var(--text-main);
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      padding: 16px;
+      border-radius: 4px;
+    }
+    .description-text p + p {
+      margin-top: 10px;
+    }
+
+    .screenshots-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .screenshots-grid img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 4px;
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .screenshots-grid img:hover {
+      border-color: var(--accent-gold);
+      transform: translateY(-2px);
+    }
+
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.9);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 85vh;
+      border-radius: 4px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    }
+    .lb-btn {
+      position: absolute;
+      background: rgba(24, 26, 31, 0.8);
+      border: 1px solid var(--border-color);
+      color: var(--accent-gold);
+      font-size: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+    .lb-btn:hover {
+      border-color: var(--accent-gold);
+      background: #22252c;
+    }
+    .lb-close { top: 20px; right: 20px; font-size: 20px; }
+    .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+    @media (max-width: 640px) {
+      .screenshots-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <nav class="breadcrumbs">
+    <a href="index.html">Главная</a> /
+    <a href="mods.html">Модификации</a> /
+    <span id="crumb-title"></span>
+  </nav>
+
+  <header class="title-block">
+    <h1 id="mod-title"></h1>
+  </header>
+
+  <img id="mod-cover" class="hero-banner" src="" alt="Обложка модификации">
+
+  <section class="info-block">
+    <div class="section-header">Информация</div>
+    <ul class="info-list" id="info-list"></ul>
+  </section>
+
+  <div class="action-bar">
+    <a id="mod-download" href="#" target="_blank" class="btn-download">
+      СКАЧАТЬ МОДИФИКАЦИЮ
+      <span id="mod-file-info"></span>
+    </a>
+  </div>
+
+  <section class="description-block">
+    <div class="section-header">Описание</div>
+    <div class="description-text" id="mod-description"></div>
+  </section>
+
+  <section id="screenshots-section">
+    <div class="section-header">Скриншоты</div>
+    <div class="screenshots-grid" id="screenshots-grid"></div>
+  </section>
+</div>
+
+<div id="lightbox" class="lightbox">
+  <button class="lb-btn lb-close" id="lb-close" title="Закрыть">✕</button>
+  <button class="lb-btn lb-prev" id="lb-prev" title="Назад">❮</button>
+  <img id="lb-img" src="" alt="Просмотр скриншота">
+  <button class="lb-btn lb-next" id="lb-next" title="Вперёд">❯</button>
+</div>
+
+<script src="mods.js"></script>
+<script>
+  const urlParams = new URLSearchParams(window.location.search);
+  const modId = urlParams.get("id") || Object.keys(MODS_DB)[0];
+  const MOD_DATA = MODS_DB[modId] || Object.values(MODS_DB)[0];
+
+  document.title = MOD_DATA.title + " — Модификации NWN";
+  document.getElementById("crumb-title").textContent = MOD_DATA.title;
+  document.getElementById("mod-title").textContent = MOD_DATA.title;
+  document.getElementById("mod-cover").src = MOD_DATA.cover;
+  document.getElementById("mod-download").href = MOD_DATA.downloadUrl;
+  document.getElementById("mod-file-info").textContent = MOD_DATA.downloadInfo || "";
+
+  const infoList = document.getElementById("info-list");
+  if (MOD_DATA.info) {
+    for (const [key, val] of Object.entries(MOD_DATA.info)) {
+      infoList.innerHTML += '<li><span class="label">' + key + ':</span> <span class="value">' + val + '</span></li>';
+    }
+  }
+
+  const descBox = document.getElementById("mod-description");
+  if (MOD_DATA.description) {
+    MOD_DATA.description.forEach(function(p) {
+      descBox.innerHTML += '<p>' + p + '</p>';
+    });
+  }
+
+  const shotsGrid = document.getElementById("screenshots-grid");
+  const lightbox = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lb-img");
+  let currentShot = 0;
+
+  function openLightbox(index) {
+    currentShot = index;
+    lbImg.src = MOD_DATA.screenshots[currentShot];
+    lightbox.classList.add("open");
+  }
+
+  function changeShot(step) {
+    const total = MOD_DATA.screenshots.length;
+    currentShot = (currentShot + step + total) % total;
+    lbImg.src = MOD_DATA.screenshots[currentShot];
+  }
+
+  if (MOD_DATA.screenshots && MOD_DATA.screenshots.length > 0) {
+    MOD_DATA.screenshots.forEach(function(src, idx) {
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = "Скриншот " + (idx + 1);
+      img.addEventListener("click", function() { openLightbox(idx); });
+      shotsGrid.appendChild(img);
+    });
+  } else {
+    document.getElementById("screenshots-section").style.display = "none";
+  }
+
+  document.getElementById("lb-close").addEventListener("click", function() {
+    lightbox.classList.remove("open");
+  });
+  document.getElementById("lb-prev").addEventListener("click", function(e) {
+    e.stopPropagation();
+    changeShot(-1);
+  });
+  document.getElementById("lb-next").addEventListener("click", function(e) {
+    e.stopPropagation();
+    changeShot(1);
+  });
+  lightbox.addEventListener("click", function(e) {
+    if (e.target === lightbox) lightbox.classList.remove("open");
+  });
+  document.addEventListener("keydown", function(e) {
+    if (!lightbox.classList.contains("open")) return;
+    if (e.key === "Escape") lightbox.classList.remove("open");
+    if (e.key === "ArrowLeft") changeShot(-1);
+    if (e.key === "ArrowRight") changeShot(1);
+  });
+</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://yandex.ru', 'ym');
+
+    ym(114728647, 'init', { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+
+    document.getElementById("mod-download").addEventListener("click", function() {
+        ym(114728647, 'reachGoal', 'download_module', {
+            module_id: 'mod_' + modId,
+            module_title: MOD_DATA.title
+        });
+    });
+</script>
+<noscript><div><img src="https://yandex.ru" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
