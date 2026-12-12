@@ -978,7 +978,7 @@ const MODULES_DB = {
       { name: "DBCall", role: "Разработчик 1 главы →", url: "catalog.html?author=DBCall" },
       { name: "Lex", role: "Разработчик 2 главы →", url: "catalog.html?author=Lex" },
       { name: "Aiwan", role: "Разработчик 3 главы →", url: "catalog.html?author=Aiwan" },
-      { name: "Gennady Rem", role: "Обновление →", url: "catalog.html?author=Gennady-Rem" }
+      { name: "Gennady Rem", role: "Обновление →", url: "catalog.html?author=Gennady+Rem" }
     ],  // автор
 
     screenshots: [
@@ -2290,7 +2290,7 @@ const MODULES_DB = {
     ],
 
     authors: [
-      { name: "Ossian Studios Inc.", role: "Разработчик модуля →", url: "catalog.html?author=Ossian+Studios+Inc." },
+      { name: "Ossian Studios", role: "Разработчик модуля →", url: "catalog.html?author=Ossian+Studios" },
       { name: "Люк Скалл", role: "Разработчик модуля →", url: "catalog.html?author=Люк+Скалл" }
     ],
 
