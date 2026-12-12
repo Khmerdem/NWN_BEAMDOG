@@ -126,6 +126,9 @@
 
 <script src="modules.js"></script>
 <script>
+  const DB_URL = "https://firebaseio.com";
+  const BASE_WEIGHT = 5;
+
   const urlParams = new URLSearchParams(window.location.search);
   const gameFilter = urlParams.get("game");
   const authorFilter = urlParams.get("author");
@@ -163,20 +166,49 @@
     return modA.title.localeCompare(modB.title);
   });
 
+  function calcScoreText(mod, ratingData) {
+    const baseScore = parseFloat(String(mod.score || "").replace(",", "."));
+    const hasBase = !isNaN(baseScore) && baseScore > 0;
+    const uSum = (ratingData && ratingData.sum) ? ratingData.sum : 0;
+    const uCount = (ratingData && ratingData.count) ? ratingData.count : 0;
+
+    const totalSum = (hasBase ? baseScore * BASE_WEIGHT : 0) + uSum;
+    const totalCount = (hasBase ? BASE_WEIGHT : 0) + uCount;
+
+    if (totalCount > 0) {
+      return "★ " + (totalSum / totalCount).toFixed(1) + " / 10";
+    }
+    return "";
+  }
+
   if (filtered.length === 0) {
     listEl.innerHTML = '<div class="empty-msg">В этом разделе пока нет добавленных модулей.</div>';
   } else {
     filtered.forEach(function([id, mod]) {
-      const scoreText = mod.score ? "★ " + mod.score + " / 10" : "";
+      const scoreText = calcScoreText(mod, null);
       listEl.innerHTML +=
         '<a href="module.html?id=' + id + '" class="module-banner-card">' +
           '<img src="' + mod.cover + '" alt="' + mod.title + '">' +
           '<div class="card-footer">' +
             '<strong>' + mod.title + '</strong>' +
-            '<span class="card-meta">' + scoreText + '</span>' +
+            '<span class="card-meta" id="score-' + id + '">' + scoreText + '</span>' +
           '</div>' +
         '</a>';
     });
+
+    fetch(DB_URL + "/ratings.json")
+      .then(function(res) { return res.json(); })
+      .then(function(allRatings) {
+        if (!allRatings) return;
+        filtered.forEach(function([id, mod]) {
+          if (allRatings[id]) {
+            const metaEl = document.getElementById("score-" + id);
+            if (metaEl) {
+              metaEl.textContent = calcScoreText(mod, allRatings[id]);
+            }
+          }
+        });
+      });
   }
 </script>
 
