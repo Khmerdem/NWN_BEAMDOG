@@ -3,7 +3,7 @@ const MODULES_DB = {
     title: "Elegia Eternum", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/elegia-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://neverwintervault.org/project/nwn1/module/international/ee1-elegia-eternum-russian-version", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 2.65", // Текст на кнопке Скачать CEP
@@ -32,7 +32,7 @@ const MODULES_DB = {
     ], // награды
 
     description: [
-      "История начинается привычно: искатель приключений в поисках могущественного артефакта останавливается в таверне. Но именно с этого момента герой погружается в таинственный мир её обитателей.",
+      "Все началось с такого простого квеста... вот вы, смелый искатель приключений, ищете волшебный посох. Там была гостиница на краю мира, с группой дружелюбных местных жителей, готовых помочь... а потом дела становились все более и более сложными, более ужасающими. На ваших глазах раскинулся лабиринт печали и отчаяния, окутывающий всех... лабиринт, который пел песню скорби по тем, кто ушел из жизни.",
       "Драматический и мистический модуль от Стефана Гагнье с авторской музыкой, озвучкой и портретами персонажей, где акцент сделан на атмосфере, диалогах и исследовании окружения."
     ],  // описание
 
@@ -55,7 +55,7 @@ const MODULES_DB = {
     title: "Excrucio Eternum",
     game: "nwn1",
     cover: "images/excrucio-banner.jpg",
-    downloadUrl: "https://yandex.ru...",
+    downloadUrl: "https://disk.yandex.ru/d/lqDyg77baHS4sQ",
     downloadInfo: "Русификатор встроен",
     cepUrl: "",
     cepLabel: "",
@@ -424,7 +424,7 @@ const MODULES_DB = {
     title: "Prophet - Chapter 0 - It Cannot Be Denied", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/prophet-0-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/qEhcKvq4W0rIjQ", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "https://disk.yandex.ru/d/wkTwUDPRvbEkSQ", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 1.69", // Текст на кнопке Скачать CEP
@@ -478,7 +478,7 @@ const MODULES_DB = {
     title: "Prophet - Chapter 1 - By the Will of Kings and Mortals", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/prophet-1-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/Prophet%20-%20Chapter%20I%20-%20By%20the%20Will%20of%20Kings%20and%20Mortals%20(%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA%20%E2%80%93%20%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%201%20%E2%80%93%20%D0%92%D0%BE%D0%BB%D0%B5%D1%8E%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B9%20%D0%B8%20%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%BD%D1%8B%D1%85)%20v2.0", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "https://disk.yandex.ru/d/wkTwUDPRvbEkSQ", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 1.69", // Текст на кнопке Скачать CEP
@@ -529,7 +529,7 @@ const MODULES_DB = {
     title: "Prophet - Chapter 2 - The Century of Sorrow", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/prophet-2-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/Prophet%20Chapter%20II%20-%20The%20Century%20of%20Sorrow%20(%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA%20%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0%20II%20%E2%80%94%20%D0%92%D0%B5%D0%BA%20%D1%81%D0%BA%D0%BE%D1%80%D0%B1%D0%B8", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "https://neverwintervault.org/sites/neverwintervault.org/files/project/8011/files/cep_2_65_full.7z", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 2.65", // Текст на кнопке Скачать CEP
@@ -580,7 +580,7 @@ const MODULES_DB = {
     title: "Prophet - Chapter 3 - That Which is Destined", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/prophet-3-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.com.am/d/Fftfbk6djBddDg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "https://neverwintervault.org/sites/neverwintervault.org/files/project/8011/files/cep_2_65_full.7z", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 2.65", // Текст на кнопке Скачать CEP
@@ -630,7 +630,7 @@ const MODULES_DB = {
     title: "The Cave of Songs", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/cave-songs-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/LuHrh1mABy964Q", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "Требуется CEP 2.65", // Текст на кнопке Скачать CEP
@@ -681,7 +681,7 @@ const MODULES_DB = {
     title: "Cormyrean Nights", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/cormyr-nights-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/Cormyrean%20Nights%20v1.37%20%5BRUS%5D", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -731,7 +731,7 @@ const MODULES_DB = {
     title: "Knight Tale", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/knight-tale-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://remmgen.narod.ru/load/rycarskaja_saga/pervyj_modul/4-1-0-15", // Ссылка на скачивание
     downloadInfo: "Российский модуль", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -784,7 +784,7 @@ const MODULES_DB = {
     title: "Throne of Gwelia", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/gwelia1-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://remmgen.narod.ru/load/rycarskaja_saga/tron_gvelii/4-1-0-20", // Ссылка на скачивание
     downloadInfo: "Российский модуль", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -836,7 +836,7 @@ const MODULES_DB = {
     title: "Aribeths Redemption", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/aribeth_red-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/lB6FzVJByq93vg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -886,7 +886,7 @@ const MODULES_DB = {
     title: "A Harpers Tale", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/harpers-tale-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/AhSQIyNvk1w06g", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -939,7 +939,7 @@ const MODULES_DB = {
     title: "Curse of Levor", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/levor1-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://cloud.mail.ru/public/iUya/KHPcMSNtq", // Ссылка на скачивание
     downloadInfo: "Российский модуль", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -992,7 +992,7 @@ const MODULES_DB = {
     title: "Order of Time", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/order-time-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "http://www.wrg.ru/download.php?list.14", // Ссылка на скачивание
     downloadInfo: "Российский модуль", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1042,7 +1042,7 @@ const MODULES_DB = {
     title: "Swordflight: Chapter 1", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/swordflight-1-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/UUsQ6Y0Y87NT6w", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1096,7 +1096,7 @@ const MODULES_DB = {
     title: "Swordflight: Chapter 2", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/swordflight-2-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/KzIWmskSjPypJg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1148,7 +1148,7 @@ const MODULES_DB = {
     title: "Swordflight: Chapter 3", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/swordflight-3-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/KzIWmskSjPypJg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1200,7 +1200,7 @@ const MODULES_DB = {
     title: "Swordflight: Chapter 4", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/swordflight-4-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/KzIWmskSjPypJg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1252,7 +1252,7 @@ const MODULES_DB = {
     title: "Swordflight: Chapter 5", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/swordflight-5-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/KzIWmskSjPypJg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1303,7 +1303,7 @@ const MODULES_DB = {
     title: "Snow Hunt", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/snow-hunt-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/hpbiMGDULf5Wsg", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1354,7 +1354,7 @@ const MODULES_DB = {
     title: "Barbarians at the Gate ", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/barbarian-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/W7N7166U7bqoLw", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1402,7 +1402,7 @@ const MODULES_DB = {
     title: "Tortured Hearts 1", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/tort-heart-1-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/IoMZo__X-X2BzQ", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1504,7 +1504,7 @@ const MODULES_DB = {
     title: "Shadohaunt", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/shadohaunt-banner.jpg", // Превью
-    downloadUrl: "https://yandex.ru...", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/CoWb-o0owjPCsw/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D0%B8/Shadohaunt%20%5BRUS%5D.rar", // Ссылка на скачивание
     downloadInfo: "Русификатор встроен", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1554,7 +1554,7 @@ const MODULES_DB = {
     title: "Blackguard", // Название
     game: "nwn1", // Варианты: "nwn1", "nwnee" или "nwn2"
     cover: "images/blackguard-banner.jpg", // Превью
-    downloadUrl: "", // Ссылка на скачивание
+    downloadUrl: "https://disk.yandex.ru/d/pnT9dHekFK3tUQ", // Ссылка на скачивание
     downloadInfo: "", // Текст на кнопке ссылки
     cepUrl: "", // Ссылка на ЯДиск с CEP (оставьте "", если CEP не нужен)
     cepLabel: "", // Текст на кнопке Скачать CEP
@@ -1603,7 +1603,7 @@ const MODULES_DB = {
     title: "The Fate of Daggerdale",
     game: "nwn1",
     cover: "images/the-fate-of-daggerdale-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/KcVLKDZ7uJUxdA",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1654,7 +1654,7 @@ const MODULES_DB = {
     title: "Siege of the Heavens",
     game: "nwn1",
     cover: "images/siege-of-the-heavens-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/OaVT3TceLjwPOQ",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1703,7 +1703,7 @@ const MODULES_DB = {
     title: "NWN Battleground",
     game: "nwn1",
     cover: "images/nwn-battleground-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/pvCKW7XDcfnKSg",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1750,7 +1750,7 @@ const MODULES_DB = {
     title: "Shadowlords - Chapter I",
     game: "nwn1",
     cover: "images/shadowlords-chapter-1-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/3sx4qf-OhgjeYQ",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1799,7 +1799,7 @@ const MODULES_DB = {
     title: "Myrannis Magic Shop",
     game: "nwn1",
     cover: "images/myrannis-magic-shop-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/wcT_ewGsIXcuWQ",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1846,7 +1846,7 @@ const MODULES_DB = {
     title: "Siege of Shadowdale",
     game: "nwn1",
     cover: "images/siege-of-shadowdale-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/wl8JcP0kpwzzFA",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1899,7 +1899,7 @@ const MODULES_DB = {
     title: "Crimson Tides of Tethyr",
     game: "nwn1",
     cover: "images/crimson-tides-of-tethyr-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/fjijlgvlg5QvWw",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -1953,7 +1953,7 @@ const MODULES_DB = {
     title: "Tyrants of the Moonsea",
     game: "nwn1",
     cover: "images/tyrants-of-the-moonsea-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/z6ZkSEaGusONqA",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2007,7 +2007,7 @@ const MODULES_DB = {
     title: "Darkness Over Daggerford",
     game: "nwn1",
     cover: "images/darkness-over-daggerford-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/-WlpteXBxK0EpQ",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2060,7 +2060,7 @@ const MODULES_DB = {
     title: "Demonheart",
     game: "nwn1",
     cover: "images/demonheart-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/CoWb-o0owjPCsw/%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D0%B8%20%5BRUS%5D/Demonheart%20-%20Prelude%20%5BRUS%5D.rar",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2111,7 +2111,7 @@ const MODULES_DB = {
     title: "ShadowGuard",
     game: "nwn1",
     cover: "images/shadowguard-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/ShadowGuard%20(%D0%A1%D1%82%D1%80%D0%B0%D0%B6%D0%B0%20%D0%A2%D0%B5%D0%BD%D0%B5%D0%B9)%20v1.1",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2158,7 +2158,7 @@ const MODULES_DB = {
     title: "Witch's Wake I: The Fields of Battle",
     game: "nwn1",
     cover: "images/witchs-wake-1-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/LEW517NA9y7ryA",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2206,7 +2206,7 @@ const MODULES_DB = {
     title: "Kingmaker",
     game: "nwn1",
     cover: "images/kingmaker-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/RrVYQr4nkPfSrg",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2407,7 +2407,7 @@ const MODULES_DB = {
     title: "Siege of Shadowdale EE",
     game: "nwnee",
     cover: "images/siege-of-shadowdale-ee-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://vk.ru/doc-4491170_651732618?hash=gyV2sOjkWdOQZ5UX8FbtkIlf1yHETbnztRitWBQW2H4&dl=sSlhLSPac0oppPfN7SnLBzlAZ0JChg5e2VH1C2wjpug&api=1&no_preview=1",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2460,7 +2460,7 @@ const MODULES_DB = {
     title: "Crimson Tides of Tethyr EE",
     game: "nwnee",
     cover: "images/crimson-tides-of-tethyr-ee-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://vk.ru/doc30536176_674652682?hash=bzvd7FvNSdYYdNlu5YNiU2sAJFVkfIFJjG2kyOl4tJX&dl=xm3OT0GcqtAGFXSVAIvR8up3pOpYYQerSt8B9eOtcw8&api=1&no_preview=1",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2512,7 +2512,7 @@ const MODULES_DB = {
     title: "Throne of Gwelia Return",
     game: "nwnee",
     cover: "images/throne-of-gwelia-return-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://remmgen.narod.ru/load/0-0-1-22-20",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2560,7 +2560,7 @@ const MODULES_DB = {
     title: "Eye of the Beholder",
     game: "nwnee",
     cover: "images/eye-of-the-beholder-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/Eye%20of%20the%20Beholder%20I%20v5.4%20(MP%20version)%20%5BRUS%5D",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2607,7 +2607,7 @@ const MODULES_DB = {
     title: "Eye of the Beholder 2",
     game: "nwnee",
     cover: "images/eye-of-the-beholder-2-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2658,7 +2658,7 @@ const MODULES_DB = {
     title: "A Hunt Through the Dark",
     game: "nwnee",
     cover: "images/a-hunt-through-the-dark-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/i_zlOkSeuS_IKg/A%20Hunt%20Through%20the%20Dark%20-%20XP%20Edition%20v4.0a%20%5BRUS%20(test)%5D/A%20Hunt%20Through%20the%20Dark%20-%20XP%20Edition%20v4.0a%20%5BRUS%20(test)%5D.rar",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2705,7 +2705,7 @@ const MODULES_DB = {
     title: "History of Sullivan House",
     game: "nwn1",
     cover: "images/history-of-sullivan-house-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://drive.google.com/file/d/1kUFu2oq0fszYLhD4PbwdN45k9hHaDEMc/view",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2757,7 +2757,7 @@ const MODULES_DB = {
     title: "History of Sullivan House EE",
     game: "nwnee",
     cover: "images/history-of-sullivan-house-ee-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://drive.google.com/file/d/1z2cv7rsWM_GtDKqnrB8-EQUK-4TLwObJ/view",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
@@ -2958,9 +2958,9 @@ const MODULES_DB = {
     title: "Baldur's Gate Reloaded",
     game: "nwn2",
     cover: "images/baldurs-gate-reloaded-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/_muOT5NZmgihig",
     downloadInfo: "",
-    cepUrl: "",
+    cepUrl: "https://disk.yandex.ru/d/ZhoiXSrXEuTKwg",
     cepLabel: "Требуется Kaedrin's PrC Pack",
     installUrl: "install.html",
     reviewUrl: "",
@@ -3004,7 +3004,7 @@ const MODULES_DB = {
     title: "Misery Stone",
     game: "nwn2",
     cover: "images/misery-stone-banner.jpg",
-    downloadUrl: "",
+    downloadUrl: "https://disk.yandex.ru/d/wClWL7wcr9GdLw",
     downloadInfo: "",
     cepUrl: "",
     cepLabel: "",
