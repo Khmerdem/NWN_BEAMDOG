@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Как установить русификатор — Neverwinter Nights</title>
+  <style>
+    :root {
+      --bg-main: #111215;
+      --bg-card: #181a1f;
+      --bg-header: #22252c;
+      --border-color: #2b2f38;
+      --accent-gold: #c8a96e;
+      --text-main: #e2e4e9;
+      --text-muted: #9398a3;
+      --code-bg: #111215;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+
+    .container { max-width: 860px; margin: 0 auto; }
+
+    .top-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .breadcrumbs {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .breadcrumbs a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      transition: color 0.2s, text-shadow 0.2s;
+    }
+    .breadcrumbs a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 8px rgba(200, 169, 110, 0.7);
+    }
+
+    .btn-back {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 4px;
+      transition: border-color 0.2s, transform 0.2s, background-color 0.2s;
+    }
+    .btn-back:hover {
+      border-color: var(--accent-gold);
+      background-color: #1f2229;
+      transform: translateY(-1px);
+    }
+
+    .header {
+      margin-bottom: 24px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .header h1 {
+      font-size: 26px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+    .header p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .guide-block {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+
+    .section-header {
+      background-color: var(--bg-header);
+      border-left: 3px solid var(--accent-gold);
+      padding: 6px 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .guide-block p {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .guide-block ol {
+      padding-left: 20px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .guide-block li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background-color: var(--code-bg);
+      border: 1px solid var(--border-color);
+      color: var(--accent-gold);
+      padding: 2px 6px;
+      border-radius: 3px;
+      font-family: Consolas, Monaco, monospace;
+      font-size: 13px;
+    }
+
+    .note-box {
+      background-color: rgba(200, 169, 110, 0.08);
+      border-left: 3px solid var(--accent-gold);
+      padding: 12px 14px;
+      border-radius: 0 4px 4px 0;
+      font-size: 13px;
+      color: var(--text-main);
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="top-nav">
+    <nav class="breadcrumbs">
+      <a href="index.html">Главная</a> /
+      <a href="rus.html">Русификатор</a> /
+      <span>Инструкция по установке</span>
+    </nav>
+    <a href="rus.html" class="btn-back">← Вернуться к русификатору</a>
+  </div>
+
+  <header class="header">
+    <h1>Как установить русификатор</h1>
+    <p>Пошаговое руководство по установке перевода и кириллических шрифтов для ПК и Android.</p>
+  </header>
+
+  <section class="guide-block">
+    <div class="section-header">1. Neverwinter Nights: Enhanced Edition (ПК — Steam / GOG)</div>
+    <ol>
+      <li>Скачайте архив с русификатором и распакуйте его в любую удобную папку.</li>
+      <li>Откройте папку пользовательских файлов игры по пути: <code>Документы\Neverwinter Nights\</code></li>
+      <li>Скопируйте файл <code>dialog.tlk</code> в папку <code>lang\ru\data\</code> (если папки <code>ru</code> нет — создайте её вручную или поместите <code>dialog.tlk</code> в <code>lang\en\data\</code> с заменой).</li>
+      <li>Файлы шрифтов и интерфейса (папка <code>override</code>, если она есть в архиве) скопируйте в <code>Документы\Neverwinter Nights\override\</code>.</li>
+      <li>Запустите игру, зайдите в настройки (Options → Language) и выберите <strong>Русский</strong>.</li>
+    </ol>
+    <div class="note-box">
+      <strong>Если вместо русских букв отображаются кракозябры:</strong> убедитесь, что в папке <code>override</code> нет старых сторонних шрифтов, конфликтующих с кириллицей, и перезапустите игру.
+    </div>
+  </section>
+
+  <section class="guide-block">
+    <div class="section-header">2. Neverwinter Nights: Enhanced Edition (Android)</div>
+    <ol>
+      <li>Скачайте архив с русификатором на устройство и распакуйте его любым файловым менеджером (например, ZArchiver или CX Проводник).</li>
+      <li>Перейдите в рабочую директорию пользовательских файлов игры: <code>Android\data\com.beamdog.nwnandroid\files\user\</code></li>
+      <li>Поместите файл <code>dialog.tlk</code> в папку <code>lang\ru\data\</code> (при необходимости создайте недостающие папки вручную или замените файл в <code>lang\en\data\</code>).</li>
+      <li>Содержимое папки <code>override</code> (если она есть в архиве) скопируйте в <code>Android\data\com.beamdog.nwnandroid\files\user\override\</code>.</li>
+      <li>Запустите игру и переключите язык интерфейса на <strong>Русский</strong> в настройках.</li>
+    </ol>
+    <div class="note-box">
+      <strong>Примечание для Android 11 и новее:</strong> системный проводник может блокировать доступ к папке <code>Android\data\</code>. Используйте <strong>ZArchiver</strong> или подключите телефон к ПК по кабелю, чтобы скопировать файлы.
+    </div>
+  </section>
+</div>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://yandex.ru', 'ym');
+
+    ym(114728647, 'init', { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+</script>
+<noscript><div><img src="https://yandex.ru" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>
