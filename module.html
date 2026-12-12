@@ -489,9 +489,8 @@
 </div>
 <script src="modules.js"></script>
 <script>
-  // Определяем, какой модуль открыть по ссылке (?id=...), по умолчанию открываем elegia-eternum
   const urlParams = new URLSearchParams(window.location.search);
-  const modId = urlParams.get("id") || "elegia-eternum";
+  const modId = urlParams.get("id") || Object.keys(MODULES_DB)[0];
   const MODULE_DATA = MODULES_DB[modId] || Object.values(MODULES_DB)[0];
 
   const GAMES_MAP = {
@@ -509,7 +508,9 @@
 
   document.title = MODULE_DATA.title + " — Каталог модулей NWN";
   document.getElementById("mod-title").textContent = MODULE_DATA.title;
-  document.getElementById("crumb-title").textContent = MODULE_DATA.title;
+  const crumbTitle = document.getElementById("crumb-title");
+  if (crumbTitle) crumbTitle.textContent = MODULE_DATA.title;
+
   document.getElementById("mod-cover").src = MODULE_DATA.cover;
   document.getElementById("mod-download").href = MODULE_DATA.downloadUrl;
   document.getElementById("mod-file-info").textContent = MODULE_DATA.downloadInfo;
@@ -545,21 +546,19 @@
     infoList.innerHTML += '<li><span class="label">' + key + ':</span> <span class="value">' + (isBadge ? '<span class="tag">' + val + '</span>' : val) + '</span></li>';
   }
 
-  document.getElementById("mod-score").textContent = MODULE_DATA.score;
-  const filledStars = Math.round(parseFloat(MODULE_DATA.score) || 0);
-  const emptyStars = Math.max(0, 10 - filledStars);
-  document.getElementById("mod-stars").innerHTML =
-    "★".repeat(filledStars) + '<span style="color: #4a4f5a;">' + "★".repeat(emptyStars) + "</span>";
-
   const awardsList = document.getElementById("awards-list");
-  MODULE_DATA.awards.forEach(function(a) {
-    awardsList.innerHTML += '<div class="award-badge">' + a + '</div>';
-  });
+  if (MODULE_DATA.awards) {
+    MODULE_DATA.awards.forEach(function(a) {
+      awardsList.innerHTML += '<div class="award-badge">' + a + '</div>';
+    });
+  }
 
   const descBox = document.getElementById("mod-description");
-  MODULE_DATA.description.forEach(function(p) {
-    descBox.innerHTML += '<p>' + p + '</p>';
-  });
+  if (MODULE_DATA.description) {
+    MODULE_DATA.description.forEach(function(p) {
+      descBox.innerHTML += '<p>' + p + '</p>';
+    });
+  }
 
   function renderCollapsibleList(items, containerId, blockId, buildCardHtml) {
     const container = document.getElementById(containerId);
@@ -620,7 +619,7 @@
     lbImg.src = MODULE_DATA.screenshots[currentShot];
   }
 
-  if (MODULE_DATA.screenshots.length > 0) {
+  if (MODULE_DATA.screenshots && MODULE_DATA.screenshots.length > 0) {
     MODULE_DATA.screenshots.forEach(function(src, idx) {
       const img = document.createElement("img");
       img.src = src;
@@ -654,19 +653,96 @@
       if (e.key === "ArrowRight") changeShot(1);
     });
   }
+  // --- ЖИВОЙ РЕЙТИНГ СООБЩЕСТВА (FIREBASE) ---
+  const DB_URL = "https://firebaseio.com";
+  const BASE_WEIGHT = 5; // Вес базовой оценки из modules.js (в голосах)
 
+  const scoreNumEl = document.getElementById("mod-score");
+  const starsEl = document.getElementById("mod-stars");
+  const scoreSourceEl = document.getElementById("score-source");
   const stars = document.querySelectorAll('#rate-buttons button');
   const rateLabel = document.getElementById('rate-label');
+  const storageKey = "voted_" + modId;
+
+  function renderFinalScore(userSum, userCount) {
+    const baseScore = parseFloat(String(MODULE_DATA.score || "").replace(",", "."));
+    const hasBase = !isNaN(baseScore) && baseScore > 0;
+
+    const totalSum = (hasBase ? baseScore * BASE_WEIGHT : 0) + userSum;
+    const totalCount = (hasBase ? BASE_WEIGHT : 0) + userCount;
+
+    if (totalCount > 0) {
+      const finalScore = (totalSum / totalCount).toFixed(1);
+      scoreNumEl.textContent = finalScore;
+      const filled = Math.round(parseFloat(finalScore));
+      const empty = Math.max(0, 10 - filled);
+      starsEl.innerHTML = "★".repeat(filled) + '<span style="color: #4a4f5a;">' + "★".repeat(empty) + "</span>";
+      if (scoreSourceEl) {
+        scoreSourceEl.textContent = userCount > 0
+          ? "Оценка сообщества игроков (голосов: " + userCount + ")"
+          : "Оценка сообщества игроков";
+      }
+    } else {
+      scoreNumEl.textContent = "—";
+      starsEl.innerHTML = '<span style="color: #4a4f5a;">' + "★".repeat(10) + "</span>";
+      if (scoreSourceEl) {
+        scoreSourceEl.textContent = "Пока нет оценок — станьте первым";
+      }
+    }
+  }
+
+  renderFinalScore(0, 0);
+
+  function loadRatingFromDB() {
+    fetch(DB_URL + "/ratings/" + modId + ".json")
+      .then(function(res) { return res.json(); })
+      .then(function(data) {
+        const uSum = (data && data.sum) ? data.sum : 0;
+        const uCount = (data && data.count) ? data.count : 0;
+        renderFinalScore(uSum, uCount);
+      });
+  }
+
+  function highlightStars(val) {
+    stars.forEach(function(s) {
+      s.classList.toggle('active', Number(s.dataset.val) <= val);
+    });
+  }
+
+  const savedVote = localStorage.getItem(storageKey);
+  if (savedVote) {
+    highlightStars(Number(savedVote));
+    rateLabel.textContent = "Ваша оценка: " + savedVote + " из 10";
+  }
+
+  loadRatingFromDB();
+
   stars.forEach(function(btn) {
     btn.addEventListener('click', function() {
+      if (localStorage.getItem(storageKey)) {
+        rateLabel.textContent = "Вы уже оценили этот модуль (" + localStorage.getItem(storageKey) + " из 10)";
+        return;
+      }
       const val = Number(btn.dataset.val);
-      stars.forEach(function(s) {
-        s.classList.toggle('active', Number(s.dataset.val) <= val);
-      });
-      rateLabel.textContent = 'Ваша оценка: ' + val + ' из 10';
+      highlightStars(val);
+      localStorage.setItem(storageKey, val);
+      rateLabel.textContent = "Спасибо! Ваша оценка: " + val + " из 10";
+
+      fetch(DB_URL + "/ratings/" + modId + ".json")
+        .then(function(res) { return res.json(); })
+        .then(function(data) {
+          const newSum = (data && data.sum ? data.sum : 0) + val;
+          const newCount = (data && data.count ? data.count : 0) + 1;
+          renderFinalScore(newSum, newCount);
+          return fetch(DB_URL + "/ratings/" + modId + ".json", {
+            method: "PUT",
+            body: JSON.stringify({ sum: newSum, count: newCount })
+          });
+        });
     });
   });
 </script>
+
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -674,15 +750,10 @@
         m[i].l=1*new Date();
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114728647', 'ym');
+    })(window, document,'script','https://yandex.ru', 'ym');
 
-    ym(114728647, 'init', {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true
-    });
+    ym(114728647, 'init', { clickmap:true, trackLinks:true, accurateTrackBounce:true });
 
-    // Фиксация клика по кнопке "СКАЧАТЬ МОДУЛЬ" с передачей названия модуля
     document.getElementById("mod-download").addEventListener("click", function() {
         ym(114728647, 'reachGoal', 'download_module', {
             module_id: modId,
@@ -690,8 +761,9 @@
         });
     });
 </script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114728647" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://yandex.ru" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
-  
+
 </body>
 </html>
+
