@@ -27,7 +27,7 @@ const MATERIALS_DB = {
     title: "Разборы Дейли Днайв",
     items: [
       {
-        title: "Пример разбора механик",
+        title: "Заклинания Друида - Круг I",
         cover: "images/mat_dail_druid1.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-1-krug?anchor=&ref=im",
         meta: "Разбор • Статья ВК"
