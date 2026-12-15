@@ -28,8 +28,8 @@ const MATERIALS_DB = {
     items: [
       {
         title: "Пример разбора механик",
-        cover: "images/elegia-banner.jpg",
-        url: "https://vk.com...",
+        cover: "images/mat_dail_druid1.jpg",
+        url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-1-krug?anchor=&ref=im",
         meta: "Разбор • Статья ВК"
       }
     ]
