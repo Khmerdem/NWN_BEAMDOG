@@ -3,7 +3,7 @@ const MATERIALS_DB = {
     title: "Сообщество рекомендует",
     items: [
       {
-        title: "Лучшие модули по версии подписчиков",
+        title: "Игры рекомендуемые сообществом",
         cover: "images/elegia-banner.jpg",
         url: "https://vk.com...",
         meta: "Подборка • ВК"
@@ -30,6 +30,12 @@ const MATERIALS_DB = {
         title: "Заклинания Друида - Круг I",
         cover: "images/mat_dail_druid1.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-1-krug?anchor=&ref=im",
+        meta: "Разбор • Статья ВК"
+      }
+      {
+        title: "Заклинания Друида - Круг II",
+        cover: "images/mat_dail_druid1.jpg",
+        url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-2-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       }
     ]
