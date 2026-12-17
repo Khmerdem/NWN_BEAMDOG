@@ -34,49 +34,49 @@ const MATERIALS_DB = {
       },
       {
         title: "Заклинания Друида - Круг II",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid2.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-2-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг III",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid3.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-3-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг IV",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid4.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-4-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг V",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid5.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-5-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг VI",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid6.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-6-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг VII",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid7.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-7-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг VIII",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid8.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-8-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       },
       {
         title: "Заклинания Друида - Круг IX",
-        cover: "images/mat_dail_druid1.jpg",
+        cover: "images/mat_dail_druid9.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-9-krug?subtype=primary",
         meta: "Разбор • Статья ВК"
       }
