@@ -31,7 +31,7 @@ const MATERIALS_DB = {
         cover: "images/mat_dail_druid1.jpg",
         url: "https://vk.ru/@-223025397-neverwinter-nights-zaklinaniya-druida-1-krug?anchor=&ref=im",
         meta: "Разбор • Статья ВК"
-      }
+      },
       {
         title: "Заклинания Друида - Круг II",
         cover: "images/mat_dail_druid1.jpg",
